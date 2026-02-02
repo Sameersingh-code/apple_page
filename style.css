@@ -39,6 +39,7 @@ html, css{
 #landing{
     padding-top: 48px;
      text-align: center;
+     position: relative;
    
 }
 #landing h2{
@@ -52,11 +53,23 @@ html, css{
     padding-top: 4px;
     font-size:  30px;
      font-family: s2;
-
-    
-
    
-   
+}
+#landing button{
+    position: absolute;
+    top: 260px;
+    left: 46%;
+    right: 50%;
+    height: 50px;
+    width: 100px;
+    border-radius: 25px;
+    background-color: #0071E3;
+    color: #FFFFFF;
+    font-weight: 200;
+    font-size: 20px;
+    border: 1px solid  #FFFFFF;
+
+
 }
 #img{
     height: 520px;
